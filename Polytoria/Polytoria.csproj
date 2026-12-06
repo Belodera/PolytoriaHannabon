@@ -1,0 +1,239 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<PublishAot>true</PublishAot>
+		<EnableDynamicLoading>true</EnableDynamicLoading>
+		<InvariantGlobalization>true</InvariantGlobalization>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<Configurations>Debug;ExportDebug;ExportRelease</Configurations>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Shared VM dependencies use their canonical owners in checkout builds;
+		     frozen standalone projects carry one local copy of the same bytes. -->
+		<Compile Remove="scripts/HannabonBrowserInputCoordinates.cs;scripts/HannabonChatBubble.cs;scripts/HannabonJsonArray.cs;scripts/HannabonMaterialCatalog.cs;scripts/HannabonRunServiceClock.cs;scripts/HannabonSocketWriteRetry.cs;scripts/HannabonTimingSamples.cs;scripts/RobloxBrickColorCatalog.cs;scripts/RobloxKeyframeClip.cs;scripts/RobloxPartFactory.cs;scripts/RobloxPartFactory.Casserole.cs;scripts/RobloxPartFactory.StudioPrimitives.cs;scripts/WorldMaterializationProgress.cs" Condition="Exists('../../../shared/godot-runtime/HannabonTimingSamples.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonBrowserInputCoordinates.cs;../../../shared/godot-runtime/HannabonChatBubble.cs;../../../shared/godot-runtime/HannabonJsonArray.cs;../../../shared/godot-runtime/HannabonMaterialCatalog.cs;../../../shared/godot-runtime/HannabonRunServiceClock.cs;../../../shared/godot-runtime/HannabonSocketWriteRetry.cs;../../../shared/godot-runtime/HannabonTimingSamples.cs;../../../shared/godot-runtime/RobloxBrickColorCatalog.cs;../../../shared/godot-runtime/RobloxKeyframeClip.cs;../../../shared/godot-runtime/RobloxPartFactory.cs;../../../shared/godot-runtime/RobloxPartFactory.Casserole.cs;../../../shared/godot-runtime/RobloxPartFactory.StudioPrimitives.cs;../../../shared/godot-runtime/WorldMaterializationProgress.cs" Link="scripts/%(Filename)%(Extension)" Condition="Exists('../../../shared/godot-runtime/HannabonTimingSamples.cs')" />
+		<Compile Remove="scripts/HannabonAdmissionBudget.cs" Condition="Exists('../../../shared/godot-runtime/HannabonAdmissionBudget.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonAdmissionBudget.cs" Link="scripts/shared/HannabonAdmissionBudget.cs" Condition="Exists('../../../shared/godot-runtime/HannabonAdmissionBudget.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonRobloxMeshVisualRules.cs" Link="scripts/shared/HannabonRobloxMeshVisualRules.cs" Condition="Exists('../../../shared/godot-runtime/HannabonRobloxMeshVisualRules.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonToolGripGeometry.cs" Link="scripts/shared/HannabonToolGripGeometry.cs" Condition="Exists('../../../shared/godot-runtime/HannabonToolGripGeometry.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonLocalFriendshipFixture.cs" Link="scripts/shared/HannabonLocalFriendshipFixture.cs" Condition="Exists('../../../shared/godot-runtime/HannabonLocalFriendshipFixture.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonDisplayAvatarAssets.cs" Link="scripts/shared/HannabonDisplayAvatarAssets.cs" Condition="Exists('../../../shared/godot-runtime/HannabonDisplayAvatarAssets.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonActiveTaskCollection.cs" Link="scripts/shared/HannabonActiveTaskCollection.cs" Condition="Exists('../../../shared/godot-runtime/HannabonActiveTaskCollection.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonTaskReadyIndex.cs" Link="scripts/shared/HannabonTaskReadyIndex.cs" Condition="Exists('../../../shared/godot-runtime/HannabonTaskReadyIndex.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonTaskWaitDeadlineIndex.cs" Link="scripts/shared/HannabonTaskWaitDeadlineIndex.cs" Condition="Exists('../../../shared/godot-runtime/HannabonTaskWaitDeadlineIndex.cs')" />
+		<Compile Remove="scripts/HannabonEventPayloadQueue.cs" Condition="Exists('../../../shared/godot-runtime/HannabonEventPayloadQueue.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonEventPayloadQueue.cs" Link="scripts/HannabonEventPayloadQueue.cs" Condition="Exists('../../../shared/godot-runtime/HannabonEventPayloadQueue.cs')" />
+		<Compile Remove="scripts/HannabonPoseTimeline.cs" Condition="Exists('../../../shared/godot-runtime/HannabonPoseTimeline.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonPoseTimeline.cs" Link="scripts/HannabonPoseTimeline.cs" Condition="Exists('../../../shared/godot-runtime/HannabonPoseTimeline.cs')" />
+		<Compile Remove="scripts/HannabonAdaptivePlaybackDelay.cs" Condition="Exists('../../../shared/godot-runtime/HannabonAdaptivePlaybackDelay.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonAdaptivePlaybackDelay.cs" Link="scripts/HannabonAdaptivePlaybackDelay.cs" Condition="Exists('../../../shared/godot-runtime/HannabonAdaptivePlaybackDelay.cs')" />
+		<Compile Remove="scripts/HannabonMovementOfferWindow.cs" Condition="Exists('../../../shared/godot-runtime/HannabonMovementOfferWindow.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonMovementOfferWindow.cs" Link="scripts/HannabonMovementOfferWindow.cs" Condition="Exists('../../../shared/godot-runtime/HannabonMovementOfferWindow.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonMoverConstraints.cs" Link="scripts/shared/protocol/HannabonMoverConstraints.cs" Condition="Exists('../../../shared/godot-runtime/HannabonMoverConstraints.cs')" />
+		<Compile Remove="scripts/HannabonMoverConstraints.cs" Condition="Exists('../../../shared/godot-runtime/HannabonMoverConstraints.cs')" />
+		<InternalsVisibleTo Include="Polytoria.Tests" />
+		<Compile Include="../../../shared/godot-runtime/HannabonDragMotion.cs" Link="scripts/shared/protocol/HannabonDragMotion.cs" Condition="Exists('../../../shared/godot-runtime/HannabonDragMotion.cs')" />
+		<Compile Remove="scripts/HannabonDragMotion.cs" Condition="Exists('../../../shared/godot-runtime/HannabonDragMotion.cs')" />
+	</ItemGroup>
+
+	<!-- NativeAOT Configuration for Android and iOS -->
+	<PropertyGroup Condition=" '$(GodotTargetPlatform)' == 'android' Or '$(GodotTargetPlatform)' == 'ios' ">
+		<DisableUnsupportedError>true</DisableUnsupportedError>
+		<PublishAotUsingRuntimePack>true</PublishAotUsingRuntimePack>
+		<IsCreator>false</IsCreator>
+		<IsMobile>true</IsMobile>
+		<DefineConstants>$(DefineConstants);CLIENT</DefineConstants>
+	</PropertyGroup>
+
+	<!-- The Cloudflare Linux server uses the regular .NET runtime. NativeAOT is
+	     retained for mobile, but crashes during the first C# type load in the
+	     Linux Godot export. Luau server scripts remain native libraries. -->
+	<PropertyGroup Condition="'$(GodotTargetPlatform)' == 'linuxbsd'">
+		<PublishAot>false</PublishAot>
+	</PropertyGroup>
+
+	<ItemGroup Condition="'$(RuntimeIdentifier)' == 'ios-arm64'">
+		<DirectPInvoke Include="Luau.VM" />
+		<DirectPInvoke Include="Luau.Compiler" />
+
+		<NativeLibrary Include="native/luau/ios/libLuau.VM.a" />
+		<NativeLibrary Include="native/luau/ios/libLuau.Compiler.a" />
+		<NativeLibrary Include="native/luau/ios/libLuau.Ast.a" />
+		<NativeLibrary Include="native/luau/ios/libLuau.Bytecode.a" />
+		<NativeLibrary Include="native/luau/ios/libLuau.Common.a" />
+	</ItemGroup>
+
+	<ItemGroup Condition="'$(RuntimeIdentifier)' == 'iossimulator-arm64'">
+		<DirectPInvoke Include="Luau.VM" />
+		<DirectPInvoke Include="Luau.Compiler" />
+
+		<NativeLibrary Include="native/luau/iossimulator-arm64/libLuau.VM.a" />
+		<NativeLibrary Include="native/luau/iossimulator-arm64/libLuau.Compiler.a" />
+		<NativeLibrary Include="native/luau/iossimulator-arm64/libLuau.Ast.a" />
+		<NativeLibrary Include="native/luau/iossimulator-arm64/libLuau.Bytecode.a" />
+		<NativeLibrary Include="native/luau/iossimulator-arm64/libLuau.Common.a" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="MoonSharp.Interpreter">
+			<HintPath Condition="'$(HannabonMoonSharpAssembly)' == ''">lib\MoonSharp.Interpreter.dll</HintPath>
+			<HintPath Condition="'$(HannabonMoonSharpAssembly)' != ''">$(HannabonMoonSharpAssembly)</HintPath>
+			<Private>true</Private>
+		</Reference>
+		<!-- The repository keeps root-level compatibility copies for the standalone
+		     ZoetropeRuntime project. Compile only the organized folder copies here. -->
+		<Compile Remove="scripts/Casserole.Casserole.cs" />
+		<Compile Remove="scripts/Casserole.OwnedCache.cs" />
+		<Compile Remove="scripts/Casserole.OwnershipGraph.cs" />
+		<Compile Remove="scripts/casserole/Casserole.cs" />
+		<!-- One codec for the native authority and the browser runtime. -->
+		<!-- The desktop browser-bridge client runs the same VM as the web client.
+		     Standalone exports carry the pinned runtime files in scripts/. -->
+		<Compile Remove="scripts/ZoetropeLuaVM*.cs" Condition="Exists('../../../shared/godot-runtime/ZoetropeLuaVM.cs')" />
+		<Compile Include="../../../shared/godot-runtime/ZoetropeLuaVM*.cs" Link="scripts/%(Filename)%(Extension)" Condition="Exists('../../../shared/godot-runtime/ZoetropeLuaVM.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonTerrain*.cs" Exclude="../../../shared/godot-runtime/HannabonTerrainNode.cs" Link="scripts/shared/protocol/%(Filename)%(Extension)" Condition="Exists('../../../shared/godot-runtime/HannabonTerrainData.cs')" />
+		<Compile Remove="scripts/HannabonTerrain*.cs" Condition="Exists('../../../shared/godot-runtime/HannabonTerrainData.cs')" />
+		<Compile Include="scripts/HannabonTerrainNode.cs" Condition="Exists('../../../shared/godot-runtime/HannabonTerrainData.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonStreamingIndex.cs" Link="scripts/shared/HannabonStreamingIndex.cs" Condition="Exists('../../../shared/godot-runtime/HannabonStreamingIndex.cs')" />
+		<Compile Remove="scripts/HannabonStreamingIndex.cs" Condition="Exists('../../../shared/godot-runtime/HannabonStreamingIndex.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonStateBinary.cs" Link="scripts/shared/HannabonStateBinary.cs" Condition="Exists('../../../shared/godot-runtime/HannabonStateBinary.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonWorldBaseline.cs" Link="scripts/shared/HannabonWorldBaseline.cs" Condition="Exists('../../../shared/godot-runtime/HannabonWorldBaseline.cs')" />
+		<Compile Include="../../../shared/godot-runtime/HannabonPersistenceCodec.cs" Link="scripts/shared/HannabonPersistenceCodec.cs" Condition="Exists('../../../shared/godot-runtime/HannabonPersistenceCodec.cs')" />
+		<Compile Remove="scripts/HannabonPersistenceCodec.cs" Condition="Exists('../../../shared/godot-runtime/HannabonPersistenceCodec.cs')" />
+		<Compile Include="../../../shared/godot-runtime/ZoetropeClassRegistry.cs" Link="scripts/shared/ZoetropeClassRegistry.cs" Condition="Exists('../../../shared/godot-runtime/ZoetropeClassRegistry.cs')" />
+		<!-- Standalone source bundles carry pinned copies; repository builds use
+		     the canonical shared files and must never compile both copies. -->
+		<Compile Remove="scripts/HannabonStateBinary.cs" Condition="Exists('../../../shared/godot-runtime/HannabonStateBinary.cs')" />
+		<Compile Remove="scripts/HannabonWorldBaseline.cs" Condition="Exists('../../../shared/godot-runtime/HannabonWorldBaseline.cs')" />
+		<Compile Remove="scripts/ZoetropeClassRegistry.cs" Condition="Exists('../../../shared/godot-runtime/ZoetropeClassRegistry.cs')" />
+		<!-- Trimmer ignores, this is currently required for Godot NativeAOT projects -->
+		<TrimmerRootAssembly Include="$(TargetName)" />
+		<TrimmerRootAssembly Include="GodotSharp" />
+
+		<!-- Luau.VM -->
+		<None Include="native/Luau.VM/windows/Luau.VM.dll" Link="Luau.VM.dll" Condition="'$(GodotTargetPlatform)' == 'windows'" CopyToOutputDirectory="Always" />
+		<None Include="native/Luau.VM/macos/Luau.VM.dylib" Link="Luau.VM.dylib" Condition="'$(GodotTargetPlatform)' == 'macos'" CopyToOutputDirectory="Always" />
+		<None Include="native/Luau.VM/linux/Luau.VM.so" Link="Luau.VM.so" Condition="'$(GodotTargetPlatform)' == 'linuxbsd'" CopyToOutputDirectory="Always" />
+		<None Include="native/Luau.VM/android/libLuau.VM.so" Link="libLuau.VM.so" Condition="'$(GodotTargetPlatform)' == 'android'" CopyToOutputDirectory="Always" />
+
+		<!-- Luau.Compiler -->
+		<None Include="native/Luau.Compiler/windows/Luau.Compiler.dll" Link="Luau.Compiler.dll" Condition="'$(GodotTargetPlatform)' == 'windows'" CopyToOutputDirectory="Always" />
+		<None Include="native/Luau.Compiler/macos/Luau.Compiler.dylib" Link="Luau.Compiler.dylib" Condition="'$(GodotTargetPlatform)' == 'macos'" CopyToOutputDirectory="Always" />
+		<None Include="native/Luau.Compiler/linux/Luau.Compiler.so" Link="Luau.Compiler.so" Condition="'$(GodotTargetPlatform)' == 'linuxbsd'" CopyToOutputDirectory="Always" />
+		<None Include="native/Luau.Compiler/android/libLuau.Compiler.so" Link="libLuau.Compiler.so" Condition="'$(GodotTargetPlatform)' == 'android'" CopyToOutputDirectory="Always" />
+
+		<!-- Discord Game SDK -->
+		<None Include="native/discord/windows/discord_game_sdk.dll" Link="discord_game_sdk.dll" Condition="'$(GodotTargetPlatform)' == 'windows'" CopyToOutputDirectory="Always" />
+		<None Include="native/discord/macos/discord_game_sdk.dylib" Link="discord_game_sdk.dylib" Condition="'$(GodotTargetPlatform)' == 'macos'" CopyToOutputDirectory="Always" />
+		<None Include="native/discord/linux/discord_game_sdk.so" Link="discord_game_sdk.so" Condition="'$(GodotTargetPlatform)' == 'linuxbsd'" CopyToOutputDirectory="Always" />
+
+		<!-- Package References -->
+		<PackageReference Include="QRCoder" Version="1.8.0" />
+		<PackageReference Include="MemoryPack" Version="1.21.4" />
+		<PackageReference Include="Semver" Version="3.0.0" />
+		<PackageReference Include="TurboXml" Version="2.0.3" />
+		<PackageReference Include="ZstdSharp.Port" Version="0.8.7" />
+		<PackageReference Include="Humanizer.Core" Version="3.0.10" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Polytoria.SourceGen\Polytoria.SourceGen.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+	</ItemGroup>
+
+	<!-- ExportRelease configuration -->
+	<PropertyGroup Condition="'$(Configuration)' == 'ExportRelease'">
+		<DefineConstants>$(DefineConstants);CLIENT</DefineConstants>
+		<PlatformTarget>AnyCPU</PlatformTarget>
+		<DebugType>None</DebugType>
+		<DebugSymbols>False</DebugSymbols>
+	</PropertyGroup>
+
+	<!-- Build Target Configurations -->
+	<PropertyGroup>
+		<IsCreator>false</IsCreator>
+		<IsMobile>false</IsMobile>
+		<IsCreator Condition="'$(PT_BUILD_TARGET)' == 'CREATOR'">true</IsCreator>
+		<IsMobile Condition="'$(PT_BUILD_TARGET)' == 'MOBILE'">true</IsMobile>
+	</PropertyGroup>
+
+	<!-- Production Flag -->
+	<PropertyGroup Condition="'$(PT_PRODUCTION)' == 'TRUE'">
+		<DefineConstants>$(DefineConstants);PRODUCTION</DefineConstants>
+	</PropertyGroup>
+
+	<!-- Server Docker flag -->
+	<PropertyGroup Condition="'$(PT_DOCKER)' == 'TRUE'">
+		<DefineConstants>$(DefineConstants);PT_DOCKER</DefineConstants>
+	</PropertyGroup>
+
+	<!-- ExportDebug build (Build all) -->
+	<PropertyGroup Condition="'$(Configuration)' == 'ExportDebug' Or '$(Configuration)' == 'Debug'">
+		<DefineConstants>$(DefineConstants);DEBUG</DefineConstants>
+		<IsCreator>true</IsCreator>
+		<IsMobile>true</IsMobile>
+		<DebugType>Full</DebugType>
+		<DebugSymbols>True</DebugSymbols>
+	</PropertyGroup>
+
+	<!-- Strip out Creator -->
+	<ItemGroup Condition="'$(IsCreator)' != 'true'">
+		<Compile Remove="scripts/creator/**/*.cs" />
+		<Compile Remove="scripts/datamodel/creator/**/*.cs" />
+	</ItemGroup>
+
+	<!-- Strip out Mobile -->
+	<ItemGroup Condition="'$(IsMobile)' != 'true'">
+		<Compile Remove="scripts/mobile/**/*.cs" />
+	</ItemGroup>
+
+	<!-- Strip out Executor -->
+	<ItemGroup Condition="'$(Configuration)' == 'ExportRelease'">
+		<Compile Remove="scripts/client/executor/**/*.cs" />
+	</ItemGroup>
+
+	<!-- Strip out Datamodel Tests -->
+	<ItemGroup Condition="'$(Configuration)' != 'Debug' And '$(Configuration)' != 'ExportDebug'">
+		<Compile Remove="scripts/datamodeltest/**/*.cs" />
+	</ItemGroup>
+
+	<!-- Remove android temporary .cs files -->
+	<ItemGroup>
+		<Compile Remove="android/build/**/*.cs" />
+	</ItemGroup>
+
+	<!-- CREATOR Constant -->
+	<PropertyGroup Condition="'$(IsCreator)' == 'true'">
+		<DefineConstants>$(DefineConstants);CREATOR</DefineConstants>
+	</PropertyGroup>
+
+	<!-- MOBILE Constant -->
+	<PropertyGroup Condition="'$(IsMobile)' == 'true'">
+		<DefineConstants>$(DefineConstants);MOBILE</DefineConstants>
+	</PropertyGroup>
+
+	<!-- PT_PRIVATE_API Constant, This is used to link with Polytoria's Private API Components -->
+	<PropertyGroup Condition="'$(PT_PRIVATE_API)' == 'TRUE'">
+		<DefineConstants>$(DefineConstants);PT_PRIVATE_API</DefineConstants>
+	</PropertyGroup>
+
+	<!-- Delete PDB files after publish, we don't want leaks happening TヮT -->
+	<Target Name="DeleteFiles" AfterTargets="Publish">
+		<ItemGroup>
+			<FilesToDelete Include="$(PublishDir)*.pdb;" />
+		</ItemGroup>
+		<Delete Files="@(FilesToDelete)">
+			<Output TaskParameter="DeletedFiles" ItemName="FilesDeleted" />
+		</Delete>
+		<Message Text="Deleted PDB files: @(FilesDeleted)" Importance="high" />
+	</Target>
+
+	<!-- Disable DynamicallyAccessedMembers Analyzers in debug for improved build times -->
+	<PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+		<UseSharedCompilation>true</UseSharedCompilation>
+		<EnableTrimAnalyzer>false</EnableTrimAnalyzer>
+		<EnableAotAnalyzer>false</EnableAotAnalyzer>
+		<EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+	</PropertyGroup>
+</Project>

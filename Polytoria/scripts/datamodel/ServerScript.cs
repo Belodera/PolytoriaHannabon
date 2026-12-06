@@ -1,0 +1,42 @@
+// This Source Code Form is subject to the terms of the Mozilla Public
+// License, v. 2.0. If a copy of the MPL was not distributed with this
+// file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+using Polytoria.Attributes;
+
+namespace Polytoria.Datamodel;
+
+[Instantiable]
+public sealed partial class ServerScript : Script
+{
+	public override void Init()
+	{
+		base.Init();
+		RefreshPrivateTerrainScript(IsDetachedTerrainCopy);
+	}
+
+	internal void RefreshPrivateTerrainScript(bool isPrivate)
+	{
+		Root?.Loaded.Disconnect(OnGameReady);
+		if (isPrivate)
+		{
+			Stop();
+			return;
+		}
+		if (!InvokedEntry || Root?.Network?.IsServer != true) return;
+		if (Root.IsLoaded)
+		{
+			OnGameReady();
+		}
+		else
+		{
+			Root.Loaded.Once(OnGameReady);
+		}
+	}
+
+	private void OnGameReady()
+	{
+		if (IsDeleted || IsDetachedTerrainCopy || !Root.Network.IsServer) return;
+		TryRun();
+	}
+}

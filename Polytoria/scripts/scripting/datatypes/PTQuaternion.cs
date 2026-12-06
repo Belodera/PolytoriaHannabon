@@ -1,0 +1,249 @@
+// This Source Code Form is subject to the terms of the Mozilla Public
+// License, v. 2.0. If a copy of the MPL was not distributed with this
+// file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+using Godot;
+using Polytoria.Attributes;
+using Polytoria.Utils;
+
+namespace Polytoria.Scripting.Datatypes;
+
+// NOTE: Quaternion exposed to developers is in degrees
+public class PTQuaternion : IScriptGDObject
+{
+	internal Quaternion quat;
+
+	[ScriptProperty] public float X { get => quat.X; set => quat.X = value; }
+	[ScriptProperty] public float Y { get => quat.Y; set => quat.Y = value; }
+	[ScriptProperty] public float Z { get => quat.Z; set => quat.Z = value; }
+	[ScriptProperty] public float W { get => quat.W; set => quat.W = value; }
+	[ScriptProperty] public static PTQuaternion Identity => new() { X = 0, Y = 0, Z = 0, W = 1 };
+
+	public static PTQuaternion FromGDClass(Quaternion qu)
+	{
+		return new PTQuaternion()
+		{
+			quat = qu
+		};
+	}
+
+	public object ToGDClass()
+	{
+		return quat;
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion New()
+	{
+		return Identity;
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion New(float x, float y, float z, float w)
+	{
+		return new()
+		{
+			X = x,
+			Y = y,
+			Z = z,
+			W = w
+		};
+	}
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Add)]
+	public static PTQuaternion Add(PTQuaternion a, PTQuaternion b)
+	{
+		return FromGDClass(a.quat + b.quat);
+	}
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Sub)]
+	public static PTQuaternion SubQuaternionQuaternion(PTQuaternion a, PTQuaternion b)
+		=> FromGDClass(a.quat - b.quat);
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Sub)]
+	public static PTQuaternion SubQuaternionVector(PTQuaternion a, PTVector3 v)
+		=> FromGDClass(a.quat - new Quaternion(v.X, v.Y, v.Z, 1));
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Mul)]
+	public static PTQuaternion MulQuaternionQuaternion(PTQuaternion a, PTQuaternion b)
+		=> FromGDClass(a.quat.Normalized() * b.quat.Normalized());
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Mul)]
+	public static PTVector3 MulQuaternionVector(PTQuaternion a, PTVector3 v)
+		=> PTVector3.FromGDClass(a.quat.Normalized() * v.vector);
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Mul)]
+	public static PTVector3 MulVectorQuaternion(PTVector3 v, PTQuaternion q)
+	=> PTVector3.FromGDClass(q.quat.Normalized() * v.vector);
+
+	[ScriptMetamethod(ScriptObjectMetamethod.Eq)]
+	public static bool Eq(PTQuaternion a, PTQuaternion b)
+	{
+		return a.quat == b.quat;
+	}
+
+	[ScriptMetamethod(ScriptObjectMetamethod.ToString)]
+	public static string ToString(PTQuaternion? v)
+	{
+		if (v == null) return "<Quaternion>";
+		return $"<Quaternion:({v.quat.X}, {v.quat.Y}, {v.quat.Z}, {v.quat.W})>";
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static float Angle(PTQuaternion a, PTQuaternion b)
+	{
+		// Angle still Works with Deg
+		return Mathf.RadToDeg(a.quat.AngleTo(b.quat));
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion AngleAxis(float angle, Vector3 axis)
+	{
+		if (!float.IsFinite(angle) || !axis.IsFinite())
+			throw new System.ArgumentException("AngleAxis requires a finite angle and axis.");
+		Vector3 direction = axis.Normalized();
+		return direction == Vector3.Zero ? Identity : FromGDClass(new Quaternion(direction, Mathf.DegToRad(angle)));
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static float Dot(PTQuaternion a, PTQuaternion b)
+	{
+		return a.quat.Dot(b.quat);
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion Euler(float x, float y, float z)
+	{
+		return FromGDClass(Quaternion.FromEuler(MathUtils.Vector3DegToRad(new(x, y, z))));
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion Euler(Vector3 euler)
+	{
+		return FromGDClass(Quaternion.FromEuler(euler.DegToRad()));
+	}
+
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static Vector3 ToEuler(PTQuaternion euler)
+	{
+		return MathUtils.Vector3RadToDeg(euler.quat.GetEuler());
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion FromToRotation(Vector3 fromDirection, Vector3 toDirection)
+	{
+		Vector3 from = fromDirection.Normalized();
+		Vector3 to = toDirection.Normalized();
+
+		float dot = from.Dot(to);
+
+		Vector3 cross = from.Cross(to);
+		float sine = cross.Length();
+		if (sine == 0)
+		{
+			if (dot >= 0)
+				return Identity;
+			Vector3 perpendicular = from.Cross(Vector3.Up);
+			if (perpendicular.LengthSquared() < 1e-6f)
+				perpendicular = from.Cross(Vector3.Right);
+			return FromGDClass(new Quaternion(perpendicular.Normalized(), Mathf.Pi));
+		}
+
+		return FromGDClass(new Quaternion(cross / sine, Mathf.Atan2(sine, dot)));
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion Inverse(PTQuaternion rotation)
+	{
+		double x = rotation.X, y = rotation.Y, z = rotation.Z, w = rotation.W;
+		double squared = x * x + y * y + z * z + w * w;
+		if (squared == 0 || !double.IsFinite(squared))
+			throw new System.ArgumentException("Quaternion inverse requires finite nonzero components.", nameof(rotation));
+		return New((float)(-x / squared), (float)(-y / squared), (float)(-z / squared), (float)(w / squared));
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion Lerp(PTQuaternion a, PTQuaternion b, float t)
+	{
+		t = Mathf.Clamp(t, 0f, 1f);
+		Quaternion end = a.quat.Dot(b.quat) < 0 ? -b.quat : b.quat;
+		Quaternion q = new(
+			Mathf.Lerp(a.quat.X, end.X, t),
+			Mathf.Lerp(a.quat.Y, end.Y, t),
+			Mathf.Lerp(a.quat.Z, end.Z, t),
+			Mathf.Lerp(a.quat.W, end.W, t)
+		);
+		q = q.Normalized();
+		return FromGDClass(q);
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion LerpUnclamped(PTQuaternion a, PTQuaternion b, float t)
+	{
+		Quaternion q = new(
+			Mathf.Lerp(a.quat.X, b.quat.X, t),
+			Mathf.Lerp(a.quat.Y, b.quat.Y, t),
+			Mathf.Lerp(a.quat.Z, b.quat.Z, t),
+			Mathf.Lerp(a.quat.W, b.quat.W, t)
+		);
+		return FromGDClass(q);
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion LookRotation(Vector3 forward)
+	{
+		return LookRotation(forward, Vector3.Up);
+	}
+
+	[ScriptMethod]
+	public static PTQuaternion LookRotation(Vector3 forward, Vector3 upwards)
+	{
+		forward = forward.Normalized();
+		upwards = upwards.Normalized();
+		if (forward == Vector3.Zero) return Identity;
+		if (forward.Cross(upwards).LengthSquared() < 1e-10f)
+			upwards = Mathf.Abs(forward.Y) < .9f ? Vector3.Up : Vector3.Right;
+
+		var basis = Basis.LookingAt(-forward, upwards);
+		return FromGDClass(basis.GetRotationQuaternion());
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion Normalize(PTQuaternion quaternion)
+	{
+		return FromGDClass(quaternion.quat.Normalized());
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion RotateTowards(PTQuaternion from, PTQuaternion to, float maxDegreesDelta)
+	{
+		Quaternion fromQ = from.quat;
+		Quaternion toQ = to.quat;
+
+		float angle = fromQ.AngleTo(toQ);
+		float maxRadiansDelta = Mathf.DegToRad(maxDegreesDelta);
+
+		if (angle == 0)
+			return to; // already same rotation
+
+		// Determine interpolation factor
+		float t = Mathf.Min(1f, maxRadiansDelta / angle);
+		Quaternion result = fromQ.Slerp(toQ, t);
+
+		return FromGDClass(result);
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion Slerp(PTQuaternion a, PTQuaternion b, float t)
+	{
+		return FromGDClass(a.quat.Slerp(b.quat, Mathf.Clamp(t, 0f, 1f)));
+	}
+
+	[ScriptMethod(ConvertParamsToGD = false, SemiStatic = true)]
+	public static PTQuaternion SlerpUnclamped(PTQuaternion a, PTQuaternion b, float t)
+	{
+		return FromGDClass(a.quat.Slerpni(b.quat, t));
+	}
+
+}
