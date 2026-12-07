@@ -1,2 +1,2 @@
-Polytoria upstream through 2.0.25
+Polytoria common ancestor
 f2e991e936a265d1ba3cfd1c815d6a6a96a3b392

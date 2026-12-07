@@ -1182,7 +1182,9 @@ public partial class NPC : Physical
 			return;
 		}
 
-		bool canJump = (CanJumpFromClimb || CharBody3D.IsOnFloor() || (!_coyoteUsed && _timeSinceGrounded <= CoyoteTime)) && JumpPower > 0;
+		// Floor contact is cached until MoveAndSlide. A second request in that
+		// interval must not emit another takeoff or replay its animation.
+		bool canJump = (CanJumpFromClimb || (!_coyoteUsed && (CharBody3D.IsOnFloor() || _timeSinceGrounded <= CoyoteTime))) && JumpPower > 0;
 		bool playJumpSound = false;
 		if (canJump)
 		{

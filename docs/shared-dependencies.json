@@ -1,0 +1,1661 @@
+[
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonBrowserInputCoordinates.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonBrowserInputCoordinates.cs",
+    "sha256": "8182da069b3ba32470d627b05d7ab52dd2ce75e5351b2c851faff13d60eb8339",
+    "bytes": 704,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonChatBubble.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonChatBubble.cs",
+    "sha256": "cb21f5da37de555272983582c063c14cbd69072a6849022710859bc63eaf7fcc",
+    "bytes": 7912,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonJsonArray.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonJsonArray.cs",
+    "sha256": "7a7a08a76fc480ee5366c4f189ce94a18f2ef869ebc300f7e9db5b3c530e7e31",
+    "bytes": 552,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonMaterialCatalog.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonMaterialCatalog.cs",
+    "sha256": "f38f9b585ffb2d0bd14b23afa89dc3219635c087113c6a4323c4ba1b9d5b9c48",
+    "bytes": 3991,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonRunServiceClock.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonRunServiceClock.cs",
+    "sha256": "f18450547f5c3b9e61eb0d13b3ab74c7e518e968ebe3bce2ad2b0b157f7f7543",
+    "bytes": 2065,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonSocketWriteRetry.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonSocketWriteRetry.cs",
+    "sha256": "edccad392e359c8422863e319b46c34dfdc5ae44b2bdea1f8952b444a9810aba",
+    "bytes": 726,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTimingSamples.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTimingSamples.cs",
+    "sha256": "e7f89bec9a1481d20e6c24c5c63c24f934831570f90d9960ac6c938cda78113b",
+    "bytes": 2290,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/RobloxBrickColorCatalog.cs",
+    "compilePattern": "../../../shared/godot-runtime/RobloxBrickColorCatalog.cs",
+    "sha256": "73bc5eac0742c0a83f721c8e7e1d5f44e315a374b910e630a00a91afa9a264de",
+    "bytes": 14344,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/RobloxKeyframeClip.cs",
+    "compilePattern": "../../../shared/godot-runtime/RobloxKeyframeClip.cs",
+    "sha256": "8bd1cc7a1397c40ac599a750f78faf59914b0cebd8c3896809492671ee55d94d",
+    "bytes": 8723,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/RobloxPartFactory.cs",
+    "compilePattern": "../../../shared/godot-runtime/RobloxPartFactory.cs",
+    "sha256": "3378293f9a502226c4e4e7add691ff56c6e3e2c11dd3e2fc4f1d8548a6d123ad",
+    "bytes": 40498,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/RobloxPartFactory.Casserole.cs",
+    "compilePattern": "../../../shared/godot-runtime/RobloxPartFactory.Casserole.cs",
+    "sha256": "970b99c48a7953051eb15d0d8db0f3b14f8087c51de8265446a5252810ee5fe1",
+    "bytes": 1723,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/RobloxPartFactory.StudioPrimitives.cs",
+    "compilePattern": "../../../shared/godot-runtime/RobloxPartFactory.StudioPrimitives.cs",
+    "sha256": "76a837f2ac91327de78873b20d99f9c0a528b3b2ea57bc68c1e0f10a967d1bc5",
+    "bytes": 7206,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/WorldMaterializationProgress.cs",
+    "compilePattern": "../../../shared/godot-runtime/WorldMaterializationProgress.cs",
+    "sha256": "275136f303b6af2b3cf7fb6431cc82ed73d34653b7af2fe6abe61b5e626ceaea",
+    "bytes": 2188,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonAdmissionBudget.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonAdmissionBudget.cs",
+    "sha256": "6393b60c896c34a1c7f713b39f8f4248a9c264aa13539336949702157a26899c",
+    "bytes": 1061,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonRobloxMeshVisualRules.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonRobloxMeshVisualRules.cs",
+    "sha256": "c995c367d62e569b1bf916c56c2dbbe35fa6ea6b2d59cf7a3d3b1d1ea31e89d0",
+    "bytes": 4219,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonToolGripGeometry.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonToolGripGeometry.cs",
+    "sha256": "853717a15c5ad57e7e014bd97e4012ea4ff00434ef69b0fc264f9c0bcf609fd6",
+    "bytes": 3218,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonLocalFriendshipFixture.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonLocalFriendshipFixture.cs",
+    "sha256": "6a45cc831c405918eea4674109ea29fc6f8cfb1fbd19e04bc5878725e047f94b",
+    "bytes": 3359,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonDisplayAvatarAssets.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonDisplayAvatarAssets.cs",
+    "sha256": "19a43bf99815d90963de7af9955e681672cb80b5e81fe147c62315558e72bb0e",
+    "bytes": 10398,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonActiveTaskCollection.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonActiveTaskCollection.cs",
+    "sha256": "15a5f5e72a215decb12e8a437a84100053198cc038fc16c1a50333751ed0b17f",
+    "bytes": 3593,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTaskReadyIndex.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTaskReadyIndex.cs",
+    "sha256": "19b4e9bb97efa75e4b4155ee3a53511d0dbe373c559a6f2c90caa2d8e7fdc68a",
+    "bytes": 5543,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTaskWaitDeadlineIndex.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTaskWaitDeadlineIndex.cs",
+    "sha256": "b5ff06c8087c015d53358937d8a07c528256ba3a3763be26662ee4d799d785c3",
+    "bytes": 3534,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonEventPayloadQueue.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonEventPayloadQueue.cs",
+    "sha256": "81c3b61125e1d0c57d50a608ff6f5d96109beb995abbd4c00cb3268d420bcd76",
+    "bytes": 2113,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonPoseTimeline.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonPoseTimeline.cs",
+    "sha256": "8810ab26d8910dde334807b882e3e8cce61958949ff4abfad3889085f24a817c",
+    "bytes": 12768,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonAdaptivePlaybackDelay.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonAdaptivePlaybackDelay.cs",
+    "sha256": "07a58522b1938bdc3748bc31044f78eacd8eb9d8c9b41c8a6b0bbdfe5c40f42c",
+    "bytes": 3273,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonMovementOfferWindow.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonMovementOfferWindow.cs",
+    "sha256": "a2faa3d2cfb2ccf649e85e45854ee21638f1d6f9d36f523c571a1d4ae0a78b24",
+    "bytes": 5101,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonMoverConstraints.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonMoverConstraints.cs",
+    "sha256": "0a864c1445258e3d1e0a6130204b202f2504a15f5eeb815ebe88737b4eeabc57",
+    "bytes": 24521,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonDragMotion.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonDragMotion.cs",
+    "sha256": "b0e34b4fcb29fc807939d5b73aff9758fbeb6e379760814c6dc2425a0a86aab0",
+    "bytes": 5561,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Actors.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d163f3e552d34782e1c72abbad5dc27f73b1ba47cb9140d7138c9e5af42de7fc",
+    "bytes": 7156,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AdmissionBudget.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "288802f9ca173338db882e540f88fa58bc16df01837ac16e6c21b489169f1c80",
+    "bytes": 4461,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AdmissionLocalValues.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "a49052a0a1acdf7dbaa698a638b3e514fb8fa28580d04add2df83b061cfa7504",
+    "bytes": 890,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AdmissionPresentation.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "539f1e5185286b5122da2fa87b455eee3d301b39f0baad0f1673ae76e093ef90",
+    "bytes": 10294,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AdmissionRecovery.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "563470b25f21be215ff0c6da3d44e51df503b801b4196441b54bc14a4ea17e9e",
+    "bytes": 9867,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AnimatedPartSize.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "cc6c22b9fe98d467d1350ce31849facdbd8fa3943cdcf487f3a7553d97729e7e",
+    "bytes": 1484,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AnimationTracks.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d501394505771dfd6910e7471656664f57e38cb15119bee0a1fe60899fe69b17",
+    "bytes": 5051,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AppliedStaticState.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7eaf97f0099c806fd4176ddf5efe37f91630a1cfb4ff7cac272eda0f26263d21",
+    "bytes": 20550,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AssetThumbnailRequests.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "5880b88c08d87835fe2821c4f2e439c908e29131cb060cfd4a60376647b03ba1",
+    "bytes": 4108,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AStarGrid.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "96624ee0817fafeea41292d6538606b215589e5eaab24236f09b38625e08e154",
+    "bytes": 17910,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Attributes.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "828f79b701a999faa5da2477a16f8e7466f00fd9e5024dbfe869d65417db9687",
+    "bytes": 11782,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.AvatarThumbnails.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "cfd9c49fffee9381c0c8aa2fd0e62236f23d789400e8c82a65d4b711a2edbe69",
+    "bytes": 12262,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.BakedBorb.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7abd6f3b80bff9636eaeded9736a05431baa0eb4b06185b55ba16d482282eecf",
+    "bytes": 54201,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.BillboardComposition.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "34699dbb83cbe19ad5414b6f33f18c8d00da1b12c149ad29bb9d0fa6fb9ab456",
+    "bytes": 2629,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.BlurEffect.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "99e6202be5a450564fb4f86bb864890141b2b1f31603c55de8504fe0442ae159",
+    "bytes": 5229,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.BuildingAdornments.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "837f681349189318235c3b2b740644fe990cff752789f307ff61e9cfd54f447c",
+    "bytes": 23795,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.BuildingInput.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d176dd218044951a5659fa2d8a2961f04c1e131a2c5f4195337392fd00b8b4c1",
+    "bytes": 15982,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CameraProjection.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "9c06ef042faf9478ccf13d6bb4438f8b0f6f87581a2673697e894d50e7955a1d",
+    "bytes": 4936,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Casserole.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "27a3840adc25ca83e7f59a6df366e4e5d1c1b035bba7194e7c58c351fa2cbe54",
+    "bytes": 9447,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CharacterIncarnations.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ded62ff7562b358c09d549e4467fd81f5bec738251ced9f28391e39cf8bf253e",
+    "bytes": 1780,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ClassCompatibility.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e5fcfa4e09d928d136a07c8215f011aafd17aa5d365937c4ea6a1e2398f895ae",
+    "bytes": 98915,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ClientBootstrap.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d51a5e2f1756628a06ece5c3d920a9f7d4a7cdfd6994c74ed7f655b1497e3561",
+    "bytes": 8255,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ClientRuntimeDiagnostics.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "296da32d723e3c706b78024917d361ca0239fe2e08d16181079008fbe24de586",
+    "bytes": 7687,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CollectionAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "01fa00d04d2dfdc9e8f8b29a17c1c2cca26823800f3956a26ddd377a6ea6cffd",
+    "bytes": 15263,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CollectionService.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "839df68d4eead2358e663f23d2261e52a8d5e8b84a256a046f175860397ce15e",
+    "bytes": 15389,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactCFrame.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "2781acb275b74ddc0355afaef11018bf83052acb442e209bb0185d527dc528a4",
+    "bytes": 3669,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactColor.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "06f62dcce23980d5eea1f839f87725b5b6c4b16793f16d03c15fd948b7d089d9",
+    "bytes": 4986,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactNumberRange.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "05bf033cdb606a1d72d04d0d892e7ba32807fc59b573f4e07868e6d32760257b",
+    "bytes": 2223,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactPhysicalProperties.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "45a92e1d27aa41a42c0116dbd96ff72f6f18c34d370f5fbfc312e6dce06ac2e4",
+    "bytes": 3968,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactRayRect.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "83fac0646bbdda74f2b8b7479a420d271642d1961aed9eb7c6c4a76b2d204eb6",
+    "bytes": 9209,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactSequences.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "0910edb69089ffc3737460ea1161b4e7106733a61d46f035cf52a03f37387af3",
+    "bytes": 15466,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactStorage.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "667338fb4935564d5371ee63467fdf015508ad187db616a2a32f3e758067d8a3",
+    "bytes": 11739,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactUDim.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "88a15dc412d582cac747be8e232ffaf66897ad6b219136ae8946c42ea8292ec4",
+    "bytes": 2511,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactUDim2.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "a743acbb2809de0693fb91e045d1c3c247248138b6a7761c61bb8761514437ba",
+    "bytes": 2781,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactVector2.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "14d23d987813d2543ac17abc3cc95a6ceed4215fc304cff816ae78c7a7bcab54",
+    "bytes": 3611,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CompactVector3.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "51760468fbff8c48338855e446d8c95908f3148883666e3b380f3f0d98383d75",
+    "bytes": 2945,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ConstructionAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c6dd6d50a30a4089cb63f036352463f6db81df0896e0061e148e969cc831d8d2",
+    "bytes": 11808,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Contacts.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "48221dfaa0a98a96c4bfea157dad30a595191da249568743699bf0f08e7ce0d5",
+    "bytes": 22065,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ContentProvider.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e838e0f9b3447a2c2af9bfe20f10b1592c1df67c2ff946b043f533fe0304b78c",
+    "bytes": 12215,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ContextActionRouting.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "8a4648b6394b2eba576aecc52a9c193ae096ccfe98ae9df21067873c7c71d1ab",
+    "bytes": 10557,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ContextActions.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "742af1066a9c0505f77123a8251929242d5c86871dff6187dd3bc803f9cc2ad9",
+    "bytes": 13021,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ContextGlobals.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "0cd2aaac3e4a5fd7d8a62043cf21c547da8ad924ee92ee0011066eb4ba20622e",
+    "bytes": 7344,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CoroutineCallbacks.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7145dc65e3fe1f0af47f820246fc3b393948513b4b61cb3be039228026b20cf4",
+    "bytes": 1100,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CoroutineResults.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "6ef6d2d638f71c38835b4296af17ba8a4e6dc1334e5a3ca358e4e38f97263365",
+    "bytes": 808,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "89f81bcb9049b604ad68287e4340394f463613ad22f84253c2f7e4022ff67161",
+    "bytes": 1589533,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.CsgPhysics.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "48800a59f35e144f1e28d60295354213e008947806780ee39025a6f80c21094f",
+    "bytes": 5029,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Curves.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d89406c90e3702816aa3b9d4ab995da08ccda3e48388920242a5d3cfcc761577",
+    "bytes": 17953,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.DirectStaticPhysics.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "9b9de8c2a8682b4089f16453d645bd8e299d090652672128aa8dda2068e44900",
+    "bytes": 31714,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.DisplayAvatars.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "bc99a23a412bb528dcb0b734ee412b9deeff3ebb685b34b6f08b1fe5c5979f2e",
+    "bytes": 9310,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.DragCollision.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "9f7bf62e6ca15468613852d01ee4bd37ed28dee029489767088414ac49edffbd",
+    "bytes": 39037,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.DragDetector.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e68612c94586d29774c796236ecdd7221b93853569d02a60ed1b927f163a9b87",
+    "bytes": 49099,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.EnumCatalog.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "339222a5b081428471f1b7ea7d29cb92a3887115b7ecc1b75a5efe0544144b77",
+    "bytes": 10950,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.EnumIdentity.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "8ed4e14af056854244f81f266839943720ed969b84a045408c3f3af4da373e39",
+    "bytes": 1721,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.EnvironmentReflection.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "63abf9a4a118a01b3b54e813be0484bae80b8f165ec288bdbff1aa4e74531d7e",
+    "bytes": 1152,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.EventRunners.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ac3d2ee147f8e6818fb1249e86d94450d86931441b88e1d4be3791d3a6e90396",
+    "bytes": 5384,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.FastNoiseLite.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ea011534a0d01b8d8a84ddfe51b815644ea12589c445225e4bb30dac44c67e84",
+    "bytes": 22384,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Friendships.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c93b7a75d0e26592556982d1fbdfcc19c287d69a92a366756211a1cb4be4bca3",
+    "bytes": 11290,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GamepadConnections.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "3e939f5619d370c8f2695ecea82494b018405def032153db9a4ddb5da17d7864",
+    "bytes": 3432,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Geometry.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e041302a406efcb5f479f812abbb7a991fd7b4dfee459116800c658efd49b7b8",
+    "bytes": 11844,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GeometrySafety.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "1bb7e5ed86b7b4df5de40ab67cd157d15bd6d50db50e65e0d795fc54e0b17b4e",
+    "bytes": 8695,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GuiAssignmentReplay.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "33a7d5c75ef8653bcdbc3e983e6868aa66472a82ad516a1d9b425778df1ec59e",
+    "bytes": 2650,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GuiGeometry.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "20e2ff90c284cd59c39c5864d77af8070d1a934f0cbdb0c322325eea73688ed2",
+    "bytes": 7511,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GuiPresentation.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ee616dd80b8b34f113973a9ef25c3db80e2fb61a370e01ea23ff3c2b23c29e38",
+    "bytes": 13631,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GuiSelection.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e00e60ca1a2ee6758c82c37ebb8ae38bb59c223c726ab41df3ff38959e362d60",
+    "bytes": 3779,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.GuiSizeConstraint.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d26a26dd1ea39e1a967f7e8a2c340e75fb06739b00e9f22fb90523ede754d24f",
+    "bytes": 3367,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.HexColor.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "4cdf65eac3ae7bb2226287c103bfafca25851195947ff0a02e2d77d7c510eb99",
+    "bytes": 714,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.HierarchyListeners.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c63659d2dddddae32b8a60f743eb5284040a01908ca2e65adda05789d2e5c9e0",
+    "bytes": 2187,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.HierarchyVisits.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "85dd3eadb29b0ac97cc70d510ab45165cc698220c8166970f9aee66f70a8adda",
+    "bytes": 914,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.HotPaths.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "da4625b3aceb86cc636e662d7d3502e24edb5556f44627490a597bd1569cb4a0",
+    "bytes": 13550,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.HumanoidDisplay.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "8c556b4a4128abb2530d9a24e24cd15beb7b2ed808531047232d86813231e5fd",
+    "bytes": 19411,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ImageBuffers.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7f5b5cb1dcb4a40fe52d2fbc506a130830b32a473b48af25426a4d68de6a0412",
+    "bytes": 14330,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.InputConsumption.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "75056888ce6637eecb7fa144f1fd16631ea9eea8b23fb81cf98fcfcb08399805",
+    "bytes": 6033,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.InputPayloadSkip.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "678e63b0a482764d5532b6a33f55b55bc6ad1d95e2ff8436b4484fc1cb8bd5ee",
+    "bytes": 995,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.InputRelease.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "13634b4078ee455cd3ee895ced327059ddfd3b6fe542dfbfa9a8870e11dc5c08",
+    "bytes": 13069,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.InstanceMethods.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "27ebad77d63af7e18badf5961121cf722124b6fc688be06181836f7e418748ee",
+    "bytes": 127587,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.InstanceProxies.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "57faed7f767477730af838748dd500f6e2bced088ebb084b803cd846d94e649d",
+    "bytes": 12128,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.InvokeResults.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "b423ddc96610dc3bdb2eec7eac3c6f5ce360222d8b0cdc6e7033f1d3d4588b31",
+    "bytes": 1369,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.JointOrderCache.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "3dd4c78d81f3fa6793d73afa2e0e3d5ceae8f480de5bcdd6de89cadb0bab5df8",
+    "bytes": 2454,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LegacyBehavior.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "27db0837760ef91bdb928fd91333df4050c62dab8068bb08fb140546cb66b422",
+    "bytes": 3639,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LegacyEdit.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e7b21fd0202848451c38cf9b4e1b49992d7511915926b0be6dcdae4317aee1fc",
+    "bytes": 11100,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LegacyEditJoints.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "63f43ad3eefc05ec2c8dac4cfff229e837fc3a2ed5bc2c55a5acba0541a7b2a2",
+    "bytes": 5732,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LegacyEnums.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "00e0819e60d43069c92d9cb70dd6af844aa51dc9f5fd853becc984bd20062fac",
+    "bytes": 3019,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LegacyPersistence.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "932194bd35947c18e430ac7e5e3257f08bad817dc4ccbab6b0d48468d4a0595a",
+    "bytes": 17042,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LegacyPlayerTeamIntent.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "257de8d95ac08f075c4ecfc3953e20144a37e03c63ed694dbc4053a5771f3597",
+    "bytes": 2580,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LightingSettings.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "dac858d54a394bf825d50533a8d4ca3f3a8cb52a2ec4cd34909cf97f4e38c540",
+    "bytes": 5958,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LinearMemory.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "864cd6a3434c831e71b6a8caa9729c31e3d5d3ab9093f4e1427751cf75446910",
+    "bytes": 5351,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LocalRevealAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c1d519092b63a96e8243bba770bec89dd07454ae2db4bbf7f47b4f9f8d46dc26",
+    "bytes": 15485,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LuauLibraries.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "cf9f4ca6306e0ec225efd1ffbeb3d547dd5432ce3089b5040c55940c099c6590",
+    "bytes": 64126,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LuauProxy.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7f68f522dcb68f0bb3e788eae7b3625bcd580d025bc57a1734550826d94215e4",
+    "bytes": 5283,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LuauSource.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "1568707b0d57a6180d7460a2ce8ca5dbf6ab1ce1dd87096086ab41decfc712ab",
+    "bytes": 51177,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.LuauStringPack.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "dd7d38e2ba43fa7f68e3f6175b350feb882db9ff5916924e28148ff2b07f7c2f",
+    "bytes": 17392,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ManagedManifest.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ac3692ec76981948c250cfd581e3c0ddc2fba397d80a58f7e8d708b075114042",
+    "bytes": 20896,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MaterialVariants.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "3f445d6686348f686b0029684ec430629d52ceb5214c8ee8bf1d5407d18b0337",
+    "bytes": 24114,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberDispatch.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "6b0cc70c1a73b9fbcf9d4b2b54cf0c696f90c023c66f00a0ce580c73f69daf4f",
+    "bytes": 4008,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.Core.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "55bd8d52b4b4a2808fdcafa4de8496aa264913cf21ec1a094695f14359559565",
+    "bytes": 11793,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7b9efda333779eea5631fb876adf4191e8611eae7361bcdfde428fd356a4b166",
+    "bytes": 10885,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.Facades.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "f8d7cd60753c3a9825a1cef7eaf605461bb0b1d56402731764bbcabeb4fcf1e6",
+    "bytes": 13146,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.Methods.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "4f9f7d3ba90dbee4309fbddb13a99732733cd082704de5c709d07bb266402e73",
+    "bytes": 11713,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.Names.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7a50e3e3f181868a9cedd90993e56bd56b0b69bd9ba0a4686533907827809d55",
+    "bytes": 12427,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.NativeReaders.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "db6e8dbe82a7c4d79745f19202b7fd38d4ef1363d111684ad926d48ea9f704c7",
+    "bytes": 49990,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MemberSchema.NativeWriters.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7501b810e0e31870d170bd166f05ebef61771661e92abefa4c06fac659f30f40",
+    "bytes": 93867,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MeshModifiers.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "77609d771d40e035409984b6e7c0cb05c0a7dc34656de69e24a932cd83436fcd",
+    "bytes": 1401,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ModelHierarchy.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "635549b657603f3415e20b1728220ca7c7f7b08c5e54afa4921a21c39d54a6f8",
+    "bytes": 1077,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ModuleLoading.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ed1b5153edbdc15466b29e264f200b9d120f4c5c3b4a8c6e24777a682ac8b6d5",
+    "bytes": 8703,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MovementJumpEdges.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "4802081e2c8108fbfd83b010713c3b40e3034b3adfe6fe158eaefb8bccae73f8",
+    "bytes": 1494,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MoverConstraints.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "1a0f01aa5de87bfb6f7966c763d514c491a5993cee70b65e62ac923d01a65961",
+    "bytes": 16639,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.MoverSerialization.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "a2723529712b7f1ad4a865583be26a55cb2c11bdfacb15dbdef953a7f873da99",
+    "bytes": 1879,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Multiplayer.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "dcacf72cce77e5b320026f23c4824f18f9f86dad991893d25bb2afb260fb978a",
+    "bytes": 48455,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.NamedChildWaits.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "269e2ba3e0ecb69b9ce97a9343945f092fa5d500df851981775952e618c5ee09",
+    "bytes": 2174,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.NativeMetadata.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "1141b909a187704d50e502b73c0d6d818aa1783ecd129ec8d519ceb6bb226807",
+    "bytes": 4382,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.NativeRigidPresentation.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "3db0f3313c26c5a3c8fbb065f44b7ba642f919c84dbda5015fe447264a00025c",
+    "bytes": 16823,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.OwnedPhysics.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "df62cb48b8e98393c22bdd7ff01916453c83e288732595e6b613ca444bd0aac0",
+    "bytes": 8394,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.OwnerPoseDiagnostics.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "420d198a319b16337208f6c7ceba87f0c1d9d13dcd50a2cc307c1c571675630a",
+    "bytes": 9683,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PacketMemory.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "5a5bdfa03f4a1f70984de37dbb772850d535bab21dd1b0c1ad77c47eaf142bd1",
+    "bytes": 3657,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PartEnumProperties.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "49fac9c1a4a75944eaf01bb6363efea07f7464fcca93d1d7785ddc77abb18347",
+    "bytes": 1224,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ParticleAppearance.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d71e30668c3c30c2212033b6d53a8bc25e1fddd06a00f9b4671bcb053dea37e3",
+    "bytes": 23334,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PartMass.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "79e1044be54603ee7b693eeb481cad08bca9319b22d87d4debee6e4fed08e683",
+    "bytes": 8519,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PathReindexCache.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "6c12def639957f333332c408f63d46b320277b1f73f0c02401f3f57dc1f32451",
+    "bytes": 815,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Paths.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d8c08f6b21d0578b77c58f4d768b6c1e7740b3a1dcdb0692c200e40b02590217",
+    "bytes": 15291,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Persistence.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "12d7a77e6bc7111ce654ca629a6fa17454250e6624bb4a86df07f8f558748589",
+    "bytes": 36608,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PhysicalMaterialProperties.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c60e1572f169e6b416a151b9d44ce9da74535a9d32c956c627273ef39a4ee0b2",
+    "bytes": 3499,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PhysicalSurfaces.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "5ad74f737c3b2383e9920b02cdfd4eb9b8cc5ab0089fa9384bca821139bfccf5",
+    "bytes": 3136,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PolytoriaBridge.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "010641bb2d6f5a78dbaf68ec078f45202d9a5491b12b2bc9798ec5f78f4e91ed",
+    "bytes": 372322,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.PresentationAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "1bc14072004e3aaa042dd6fac65391e41a70659ec12e89b22a7e998166141bc2",
+    "bytes": 64053,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ProximityPrompt.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "4cbc46e0bba1cf5f732c650a2d0bda66f897594396d9a6166fabe63f6ca6c835",
+    "bytes": 11469,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ProximityPromptProperties.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "15da562bd568724aa203cffe0ad124d00b23dff5410629df03366c6b9d8c0653",
+    "bytes": 1278,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.RandomGenerator.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "711f216af8cd8c90f38c851da1374d1c8c2e9e7e17309bde6860d9fb1d638973",
+    "bytes": 5053,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Raycast.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "51dea1cf22d595ba04dba8b7d277474f421348f2f88e1951514aa992a5b99c8a",
+    "bytes": 26930,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ReadOnlyProperties.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c755f4341d32175081a09de686fc6b0cd9fad9e387e8799e52ada4167e3fcb8d",
+    "bytes": 198,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ReplicatedAnimationTracks.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "49b12280912a67d95cccb43bee157a854e16c53d0842b00315b96e56de167419",
+    "bytes": 5601,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ReportIo.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "71c415cfc7a95ff05ade7c55ab289c9cda963f66def79bbc0bc8a9b9e5712b39",
+    "bytes": 9855,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ReportRepairs.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "32331c4031e1558e236182aa3a8a0877ec278eeb70ddf53962463627961d4acc",
+    "bytes": 3469,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.RetainedBoard.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "07633e7b195866ebf9d2b8c1bfc4e449285c7ab43da2d4e819d41ba97131ef00",
+    "bytes": 4771,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.RetainedPlayerData.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "daaab00f3be24dbc9b61152ecc18d4e59d99d0afb597c12c8910fd8346cf6154",
+    "bytes": 18231,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.RetainedStaticAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "3c0d91329832c701525a1d11236223fd197a1d52fb103f0c614252ce918f7b97",
+    "bytes": 9209,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.RetiredCharacterStreaming.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "80209fadfbec5841aef3a2f7c75755b27d7cd998fc79e26e95069a3b82908ca9",
+    "bytes": 2263,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.RobloxClips.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "104f9dadaf47a9e3a03d696775e25269f2d1343f348ada7c41fde5006e4a9adf",
+    "bytes": 12270,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SafeCompatibility.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e26caa90842cf817f219fe3776bc89f4162e6683578aad953349f36e98663867",
+    "bytes": 1548,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SchedulerYields.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d446aca7780cfeed59c5ff4da9f823fc9920af9eb55b6770db690860e70d6973",
+    "bytes": 1190,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ServerClock.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "1ccff08e07f01834a80afdf753097c445d87c37936f2e6c6f1af07de4b72df23",
+    "bytes": 1125,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SharedValues.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d1762d9caf04088821ef41171ea5a8c7ab62eda41c5d5b094afc92a0404a96ed",
+    "bytes": 15972,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SignalIdentity.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e2d9770b1964bcb642be85218460f3efa1f7b4115dead5aa69e72f1cf367fae6",
+    "bytes": 955,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SignalProxies.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "dc32d45d03b13461d9b740dd89f1b9570621ac50035143d4e93e2396f3216250",
+    "bytes": 7258,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Sky.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "39f6e6b543859f6b7e75fa77cd790f68740a59cfe83c8d9d5b5c698d85e7d801",
+    "bytes": 13940,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SourceCache.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ea1b1c90e3ac72cdb1dd3b1b4533c779c3cd3ea9d7866986e79ffdd041d8c317",
+    "bytes": 6733,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SourceIndexIdentity.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d532c9ddd2e45135c0b6d82986ce88d38e728d93cfc9c993df5b336128136a44",
+    "bytes": 1618,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SpatialAttachments.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "8a12363031f71c7bcddd47ffcc3b662b92a9a6780948b1dfabd25bf6e38bfa10",
+    "bytes": 2304,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StartupScriptIdentity.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "a3dfaf14ba58b611c53607ff674ea6c3dc1cda86c6cebee7f2d0310847a77900",
+    "bytes": 2071,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StateAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7908dfa912a1cefbe1f1b010cfcc275176db6b6c69fa539073ae87c4c54a84b4",
+    "bytes": 9791,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StaticAppearance.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "f07334dda7b6c3780b490a125e82aacbfabf0cad01b4b4a9fc7cc9adac0b7dcc",
+    "bytes": 3163,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StaticLightCohorts.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "2bb845dac94598b35e1b5089a79d33460085a7f0072b3823afed386473e9ac8c",
+    "bytes": 13865,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StaticVisuals.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7d613e617361231dbe32cb52c8cfe3498c81c231938a9d952af83fbac137f5f9",
+    "bytes": 36306,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StreamCommitBudget.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "bbe800e04401c4d81993252beb4cdd581010aec7c8b90d8cf8a7a462a2055b41",
+    "bytes": 431,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Streaming.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d0c30318c4ff7b22fae5dccfe078464faeb8fec8167a25fa563c7e27160b5d21",
+    "bytes": 31338,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StreamingModules.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "5f7b9f369b4bf1ffec7c302d98acfa0dbd30da3c6f6b0099806e2151174ddedb",
+    "bytes": 6278,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StreamingTransactions.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "4210e736b923650e1238584394eef0545c1bfb9ab6f0716025c2376db2860f2f",
+    "bytes": 59183,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StreamTransitionPresentation.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "fc12a5005ee69abcfc8afc5149cebf7c5a9599a8922802d48181d339d0cddea8",
+    "bytes": 60916,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.StudioPrimitives.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "d2200dde9ec98e021e594bd737f74ee2dc5ec47697577881d57eeb243cf30b66",
+    "bytes": 680,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SuperBorb.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "01241d9ec3fc71b92ba8a74924cabe8eaee3d809a85dbb88df334de35c0bcb33",
+    "bytes": 5412,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.SurfaceSettings.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "73c3b75356796ccd320eb51965416c257fae7b0482f3e830c014a1e87c4a2f12",
+    "bytes": 3498,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Task.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e73d525fd376e958e2ab2683cc162a5fecad65a935129da0ae2514762521c710",
+    "bytes": 8741,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TaskContinuations.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "567e47de7a791f99616de001c1ae2623eb94b3f1d47a9a3ee3b7baeeebf79079",
+    "bytes": 3549,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Terrain.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "53a5b80a3ca5f40cdf1f1b8c76ddb9bc387e8132b07eaa42646211dcfb3e7b4a",
+    "bytes": 32703,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TerrainBasePart.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "bed352e297977fece1c8ca66ef0b0c4e2ce665e2965dfea065b95d1876e4bc5e",
+    "bytes": 4686,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TerrainDatatypes.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "6d9194186aa8d675e8c4d6d3424cf752df3cea93366fdd9723145adf27ba24f3",
+    "bytes": 6250,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TerrainLegacy.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "076bc7b92a83496f5946f2ca4b5d2bdfe99fa7d0c277ef73ea3356bf6e7ea581",
+    "bytes": 3069,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TerrainRegions.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "3d78c505ad72f6a92d8c2a7333412373dbe0b3f9065219828358a1becbe608cc",
+    "bytes": 5656,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TerrainSlots.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "528b1ce3570bf6748ce44718c90eb9a11341a224b09bf50122ac382d8a44795f",
+    "bytes": 3731,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TextTruncation.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ac068b59223abe01f7c70b02f632a901935a3136c673c486406cbd492beeb53a",
+    "bytes": 3315,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ThreadEnvironments.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "a3f674f9f7df61ab1ff009417547833aa2b1d0b37f76bcdbfc18c3d844b4f933",
+    "bytes": 454,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ToolAuthority.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e8167e3b76eec17ae47000224fcb66c660505f343f7a76dc4782b3c0bfe67ae0",
+    "bytes": 14034,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ToolLifecycle.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "05b8e47a592fb311a0a78ff1ad4c1f169cc6ac4e899d4583234ed97f7986a8e9",
+    "bytes": 9822,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ToolScriptReadiness.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c9e17334c6f48c48c2d44fd6ff9f9493b4018cd96dbccd11a44ddd25bd73874a",
+    "bytes": 3160,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.Tweening.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "e037ab99f431ddb63ebad0aa6106d6210aa71b40aeec741ea0a986d2dc76dc97",
+    "bytes": 51817,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TweenLifecycle.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "ff3ae6ef1234dfca79119d1af9016e4a7267efc83ed1837513de8f8b13aa08fd",
+    "bytes": 3536,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.TypedAdmission.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "31cb25b8603e894d95d2837972d8fd444ae4dfd478f7ce5001ee8ac64814ae54",
+    "bytes": 38366,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.UtilityHandles.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "f1443a0da6c146e4410e716a1116aa98b10db02829bb0d7dab0223b745986262",
+    "bytes": 4125,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.VehicleInputLatency.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "840e2f218223617821f7ca995bdceadd6da16004e97da31842eeed4c07c8767b",
+    "bytes": 2126,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.VehiclePrediction.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7985fb4fa76f386d497dc00d85ee28f2f0f54e6ba9b2c6e299e3d367ddd362b0",
+    "bytes": 23391,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.ViewportFrame.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "6d46ea79173f74e0474882a2d0c49e46f5d23177e038b656f37c4a066b2dddb0",
+    "bytes": 10550,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WeldGraph.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "6ccfa2559d5eda938ce878e304460e4356dd6f6bd762f45c1e1a3ea7166198c9",
+    "bytes": 23591,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WorldBaseline.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "b5650b0eedfdb6bdbdbad79969ddc55684b4514e7660226260637ff45340b192",
+    "bytes": 9515,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WorldGuiAdornee.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "7485420ea618c65b2efb72441aff4146212cd44b6bebd9663a7562e812431577",
+    "bytes": 2314,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WorldGuiComposition.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "06183d7f95d17b34e35f3d365e0b4e0371a8778bcba4dfd29916b13a19f1c2eb",
+    "bytes": 16695,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WorldGuiInput.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "c511d6e1d9eba4d4f8d95470962076ab716f43c7f4a1f19ca7356806c98a096f",
+    "bytes": 18008,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WorldGuiText.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "dd6a9d0cab3086f3e243456a2c9fc33b269244813623eb0709f8efa2e315669a",
+    "bytes": 1477,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeLuaVM.WorldMemory.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeLuaVM*.cs",
+    "sha256": "87164861ad8d1f81e2d7fb09e3d4f946a5ac650637d9af5c34b62bbf60c4ad4e",
+    "bytes": 853,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainContactSet.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "7824b224625f2e86246c52d6d8956753600ec30e85a8ea2d1b727b57637adc9a",
+    "bytes": 2503,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainCopyCodec.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "dee597f2fd2c653d47bf773bade92bd16c7e5485c7cfeb0bd1c837e282684b47",
+    "bytes": 5651,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainData.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "7dad931602ce9ecddafda2da5a332b9500503b598de2ae539ffbc98dfa75ce2f",
+    "bytes": 31589,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainFluidMath.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "f26afe4790d0bc1461ae6ccc2193327d4262598b9c3629abef90875420288c73",
+    "bytes": 3134,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainMaterialDefinition.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "a069b6b35bfaf4e12418a06fd4306e4d975510ce5a2f867586ade4171039bdcb",
+    "bytes": 798,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainMaterialPhysics.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "36592c3aa5953a299f65e44a1108a17728cd3661455c0827cf3bc44120080040",
+    "bytes": 3753,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainMaterialShader.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "93c9b80a9fb35cbbf6804d41fd28d2269d8511ef4c99647032ed5bbfb3dcff01",
+    "bytes": 8047,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainMaterialSlots.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "eab793bf5d16631646ee50155b07fad6a598cce898769bf79b8b8654a385a5c7",
+    "bytes": 7798,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainMesher.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "8743caff69c8a9f39f35f6b3a900ea9893596fea13f23e5776d75368e0c5bd06",
+    "bytes": 21504,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainNode.Appearance.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "2fe51faa210a13338caea43801b6e96bcb122e03ffc5fddc33a2dab1811d401f",
+    "bytes": 13676,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainNode.Contacts.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "3a30b460f16114144b822b3a6175516a3a99d67dbef9d6b6a2d69c42e3d7fdb9",
+    "bytes": 2054,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainNode.MaterialResidency.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "6136365d53f6832892aa771407c5f420f8b64fcd1222d24a0a589691db80a52b",
+    "bytes": 3539,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainNode.Materials.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "2d73d36436923078a2c7c153b1e4d5ad9ac4c85abaf92e26519cbf492d9eda9f",
+    "bytes": 4096,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainNode.Physics.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "ce2952409e7ab920f87730d6d01a0e0139d8259b16011962ea37e92a66367f86",
+    "bytes": 1065,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainNode.SlotGrass.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "eee37f1c8883de3412bd1938c055e5fa38b2a1de1af73d5c843b6777564d9318",
+    "bytes": 2508,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainOperations.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "b618573de6fb45c71bc3f43237c0ac9be5b3e20d8279a0b52d28ea5cb3db7448",
+    "bytes": 4606,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainShapeQueries.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "5ed22039fa92a0d2bc476c2cf0c923243755d3b2c47364fb4a28b893006a1b42",
+    "bytes": 8600,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonTerrainValueCodec.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonTerrain*.cs",
+    "sha256": "eb364bd431cdaea760ba012007efa09391844bc8cbcc41d845841cdb2701bec2",
+    "bytes": 2408,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonStreamingIndex.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonStreamingIndex.cs",
+    "sha256": "63073dc3a253dd3c8aa103950bec5740e0a23cefad492fb4404e5f75324f0c1c",
+    "bytes": 18126,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonStateBinary.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonStateBinary.cs",
+    "sha256": "6c83913fef4f5e47ad5422ab80eeb6265389ca5b9a7525dfbd4fa53988e68d4f",
+    "bytes": 57438,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonWorldBaseline.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonWorldBaseline.cs",
+    "sha256": "264ce877cdc96d34b6e6ed422c385b774d0d306c46f9967dcb3bac7eb1a849e3",
+    "bytes": 16609,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/HannabonPersistenceCodec.cs",
+    "compilePattern": "../../../shared/godot-runtime/HannabonPersistenceCodec.cs",
+    "sha256": "3c5379047dba3b8c62dd48b25681a2e9059bab49a5f4e122b6638478cda71c7b",
+    "bytes": 6730,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  },
+  {
+    "source": "OlympicProject/shared/godot-runtime/ZoetropeClassRegistry.cs",
+    "compilePattern": "../../../shared/godot-runtime/ZoetropeClassRegistry.cs",
+    "sha256": "1e8e24891274b8fad5533d4b8b698491b49897c79d710ff262e341f3a67b9aca",
+    "bytes": 17507,
+    "licenseDecision": "Not granted by this audit, excluded from public candidate"
+  }
+]

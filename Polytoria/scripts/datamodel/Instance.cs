@@ -1591,6 +1591,14 @@ public partial class Instance : NetworkedObject
 		gui.SizeRelative = Vector2.Zero;
 		gui.SizeOffset = new Vector2(100, 100);
 		gui.PivotPoint = Vector2.Zero;
+		// Apply content presets only to the matching Roblox source class.
+		// Native controls and ImageButton's inherited label retain their defaults.
+		if (instance is UILabel label && instance.RobloxSourceClass is "TextLabel" or "TextButton")
+			label.Text = instance.RobloxSourceClass == "TextButton" ? "Button" : "Label";
+		else if (instance is UITextInput input)
+			input.Text = "TextBox";
+		if (instance is UIScrollView scrolling)
+			scrolling.RobloxCanvasSizeRelative = new Vector2(0, 2);
 		// Passive Roblox Frames and labels must not inherit native UIField's
 		// active default: the browser honors that replicated flag as an input
 		// sink, which would mark otherwise valid weapon clicks as processed.

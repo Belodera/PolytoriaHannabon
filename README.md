@@ -1,19 +1,23 @@
 # PolytoriaHannabon
 
-MPL source disclosure for the modified Polytoria files in the reviewed 0.0.4 source snapshot.
+Modified Polytoria engine source used by the Hannabon integration. This repository discloses the reviewed Polytoria-covered files and their modifications. It is a source snapshot, and does not contain a complete standalone application.
 
-The upstream base is Polytoria through 2.0.25, commit f2e991e936a265d1ba3cfd1c815d6a6a96a3b392. This snapshot contains the upstream source files and their native fork modifications. It preserves those modifications rather than substituting stock upstream implementations.
+## What changed
 
-## License
+The full native integration adds Roblox world conversion and API compatibility, a Zoetrope browser authority protocol, streaming and replication lifecycle handling, physics ownership, native Luau execution changes and durable game persistence. Some of those implementations are separately written components outside this public disclosure.
 
-Polytoria-covered source and modifications to covered files are provided under Mozilla Public License 2.0. The full text is in LICENSE. Existing third-party notices retain their own terms.
+Read [the fork map](docs/FORK.md) for the distinction between changes present here and external implementations. Read [build inputs](docs/BUILD-INPUTS.md) before attempting a build. Referencing an external component does not mean its source is included or licensed here.
 
-The MPL applies to its covered files. This repository makes no blanket grant over separately owned components or imported game content.
+## Source identity
 
-## Scope and building
+The common upstream ancestor is `f2e991e936a265d1ba3cfd1c815d6a6a96a3b392` in [Polytoria/polytoria-game](https://github.com/Polytoria/polytoria-game). The earlier description saying this hash was simply "through 2.0.25" was imprecise, the ancestor is newer than that tag.
 
-This is a source disclosure for the Polytoria portion of a larger application. Separately written runtime components and dependencies are omitted. The native files can reference their interfaces, so this source snapshot is not a standalone build of the complete application.
+The original `v0.0.4` tag identifies the reviewed disclosure published on 2026-12-06. Later commits on `main` document the fork and update covered source. They do not rewrite that tag or establish correspondence with a deployed executable.
 
-Zoetrope runtime sources, the shared mover solver, Casserole and Castella implementation files, game artwork, imported assets and native binaries are excluded. The 0.0.4 tag identifies this source snapshot and does not claim a playable binary release or production deployment.
+## Licensing and scope
 
-Polytoria is a trademark of its owner. This independent fork is not affiliated with or endorsed by Polytoria.
+Polytoria-covered files and modifications to them retain MPL 2.0. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Existing third-party notices retain their own terms.
+
+The root license does not assign MPL to separate shared components, Zoetrope, MoonFlat, Casserole, Castella, imported content or artwork. No license grant is inferred from a dependency reference, class name, file location or an automatically inserted header. The shared-dependency inventory contains paths and hashes, not permission to redistribute their implementations.
+
+Polytoria names, logos and trademarks are not licensed for reuse. This independent fork is not affiliated with or endorsed by Polytoria.
